@@ -64,15 +64,15 @@ export default function LandingPage() {
       description="Providing expert medical care in the heart of Bengaluru. Metro Poly Clinic (ಮೆಟ್ರೋ ಪಾಲಿ ಕ್ಲಿನಿಕ್) is committed to your health and well-being."
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/holes-with-tensioners_1127-2026.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/holes-with-tensioners_1127-2026.jpg?_wi=1",
           imageAlt: "Luxurious Clinic Interior",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/female-medical-assistant-performs-posture-assessment-old-man_482257-122730.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/female-medical-assistant-performs-posture-assessment-old-man_482257-122730.jpg?_wi=1",
           imageAlt: "Compassionate Medical Care",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/diverse-medical-team-working-hospital-reception-desk-helping-patients-with-checkup-appointments-report-papers-nurse-receptionist-sitting-registration-counter-facility-lobby_482257-51281.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/diverse-medical-team-working-hospital-reception-desk-helping-patients-with-checkup-appointments-report-papers-nurse-receptionist-sitting-registration-counter-facility-lobby_482257-51281.jpg?_wi=1",
           imageAlt: "Professional Diagnostic Facility",
         },
         {
@@ -125,7 +125,7 @@ export default function LandingPage() {
           description: "Accurate testing and evaluation.",
           bentoComponent: "reveal-icon",
           icon: Search,
-          imageSrc: "http://img.b2bpic.net/free-photo/holes-with-tensioners_1127-2026.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/holes-with-tensioners_1127-2026.jpg?_wi=2",
           imageAlt: "White business center with beautiful textures and a unique design with interior staircases",
         },
         {
@@ -133,7 +133,7 @@ export default function LandingPage() {
           description: "Seamless care delivery for families.",
           bentoComponent: "reveal-icon",
           icon: UserCheck,
-          imageSrc: "http://img.b2bpic.net/free-photo/female-medical-assistant-performs-posture-assessment-old-man_482257-122730.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/female-medical-assistant-performs-posture-assessment-old-man_482257-122730.jpg?_wi=2",
           imageAlt: "White business center with beautiful textures and a unique design with interior staircases",
         },
         {
@@ -141,7 +141,7 @@ export default function LandingPage() {
           description: "Preventive checkups for a healthy life.",
           bentoComponent: "reveal-icon",
           icon: Heart,
-          imageSrc: "http://img.b2bpic.net/free-photo/diverse-medical-team-working-hospital-reception-desk-helping-patients-with-checkup-appointments-report-papers-nurse-receptionist-sitting-registration-counter-facility-lobby_482257-51281.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/diverse-medical-team-working-hospital-reception-desk-helping-patients-with-checkup-appointments-report-papers-nurse-receptionist-sitting-registration-counter-facility-lobby_482257-51281.jpg?_wi=2",
           imageAlt: "White business center with beautiful textures and a unique design with interior staircases",
         },
         {
@@ -149,7 +149,7 @@ export default function LandingPage() {
           description: "Gentle specialized care for children.",
           bentoComponent: "reveal-icon",
           icon: Users,
-          imageSrc: "http://img.b2bpic.net/free-photo/happy-mature-doctor-his-female-patient-shaking-hands-after-medical-appointment-clinic_637285-421.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/happy-mature-doctor-his-female-patient-shaking-hands-after-medical-appointment-clinic_637285-421.jpg?_wi=1",
           imageAlt: "White business center with beautiful textures and a unique design with interior staircases",
         },
       ]}
@@ -170,7 +170,7 @@ export default function LandingPage() {
           role: "Patient",
           company: "Bengaluru",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/happy-mature-doctor-his-female-patient-shaking-hands-after-medical-appointment-clinic_637285-421.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/happy-mature-doctor-his-female-patient-shaking-hands-after-medical-appointment-clinic_637285-421.jpg?_wi=2",
         },
         {
           id: "2",
