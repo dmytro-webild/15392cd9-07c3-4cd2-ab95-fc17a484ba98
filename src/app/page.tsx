@@ -43,7 +43,8 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroBillboardGallery
       background={{ variant: "radial-gradient" }}
-      title="Trusted Care for Your Family"
+      title="Metro Poly Clinic"
+      titleClassName="text-6xl md:text-8xl"
       description="Providing expert medical care in the heart of Bengaluru. Metro Poly Clinic (ಮೆಟ್ರೋ ಪಾಲಿ ಕ್ಲಿನಿಕ್) is committed to your health and well-being."
       mediaItems={[
         { imageSrc: "http://img.b2bpic.net/free-photo/holes-with-tensioners_1127-2026.jpg", imageAlt: "Luxurious Clinic Interior" },
